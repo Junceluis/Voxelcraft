@@ -17,4 +17,7 @@ Esc to	Pause
 
 Mostly made by Claude, directed and tested by me.
 
-1.7 is out now!
+1.7.1 is coming soon!
+
+Try it out at https://junceluis.github.io/Voxelcraft/1.7.html
+1.6 is still available at https://junceluis.github.io/Voxelcraft/1.6.html
